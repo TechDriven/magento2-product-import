@@ -50,6 +50,10 @@ Exchange/Queue:
 ## Configuration
 Admin path: Stores > Configuration > General > TechDriven Product Import
 
+<img width="2866" height="1322" alt="adminconfig" src="https://github.com/user-attachments/assets/3073796b-f72c-4a9b-b196-9b4bf31b8c36" />
+
+
+
 Settings:
 - Enabled (Yes/No)
 - CSV Path (relative to Magento root). Default: `var/import/techdriven_products.csv`
