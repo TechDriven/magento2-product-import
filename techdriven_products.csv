@@ -1,0 +1,11 @@
+sku,name,description,price,quantity,category,image_url
+SKU-0001,Classic Tee,"Soft cotton classic tee",19.99,150,Apparel,https://example.com/images/sku-0001.jpg
+SKU-0002,Slim Jeans,"Denim slim-fit jeans",49.5,80,Apparel,https://example.com/images/sku-0002.jpg
+SKU-0003,Sports Watch,"Water-resistant sports watch",129.0,35,Accessories,https://example.com/images/sku-0003.jpg
+SKU-0004,Wireless Earbuds,"Bluetooth 5.0 earbuds with case",59.99,200,Electronics,https://example.com/images/sku-0004.jpg
+SKU-0005,Stainless Bottle,"Insulated stainless steel bottle 750ml",24.0,120,Home & Kitchen,https://example.com/images/sku-0005.jpg
+SKU-0006,Running Shoes,"Breathable running shoes",89.0,60,Footwear,https://example.com/images/sku-0006.jpg
+SKU-0007,Leather Wallet,"Genuine leather bifold wallet",39.99,90,Accessories,https://example.com/images/sku-0007.jpg
+SKU-0008,Desk Lamp,"LED desk lamp with adjustable arm",32.5,70,Furniture,https://example.com/images/sku-0008.jpg
+SKU-0009,Backpack,"Daypack with laptop compartment",54.95,110,Bags,https://example.com/images/sku-0009.jpg
+SKU-0011,Ceramic Mug,"11oz ceramic coffee mug SKU-0011",9.99,300,Home & Kitchen,https://example.com/images/sku-0010.jpg

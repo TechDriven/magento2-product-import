@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <techdriven_productimport>
+            <general>
+                <enabled>1</enabled>
+                <csv_path>var/import/techdriven_products.csv</csv_path>
+                <batch_size>1000</batch_size>
+                <progress_interval>10000</progress_interval>
+                <max_retry>3</max_retry>
+                <json_path>var/techdriven_product_import.json</json_path>
+            </general>
+        </techdriven_productimport>
+    </default>
+</config>

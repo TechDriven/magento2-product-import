@@ -1,0 +1,21 @@
+{
+    "name": "techdriven/magento2-product-import",
+    "description": "Magento 2 module: Queue-based CSV product import using RabbitMQ and JSON file storage for demostration purpose.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT license",
+    "authors": [
+        {
+            "name": "Sanchit Gupta",
+            "email": "sanchitgupta@live.com"
+        }
+    ],
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "TechDriven\\ProductImport\\": ""
+        }
+    }
+}
